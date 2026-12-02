@@ -33,7 +33,7 @@
             txtNome = new TextBox();
             txtIdade = new TextBox();
             lblIdade = new Label();
-            lblcadvacina = new Label();
+            lblTitulo_cad = new Label();
             SuspendLayout();
             // 
             // btnCadastro
@@ -83,16 +83,16 @@
             lblIdade.TabIndex = 4;
             lblIdade.Text = "Idade:";
             // 
-            // lblcadvacina
+            // lblTitulo_cad
             // 
-            lblcadvacina.AutoSize = true;
-            lblcadvacina.BackColor = Color.Transparent;
-            lblcadvacina.Font = new Font("Segoe UI", 20F);
-            lblcadvacina.Location = new Point(259, 9);
-            lblcadvacina.Name = "lblcadvacina";
-            lblcadvacina.Size = new Size(363, 37);
-            lblcadvacina.TabIndex = 5;
-            lblcadvacina.Text = "FORMULÁRIO DE CADASTRO";
+            lblTitulo_cad.AutoSize = true;
+            lblTitulo_cad.BackColor = Color.Transparent;
+            lblTitulo_cad.Font = new Font("Segoe UI", 20F);
+            lblTitulo_cad.Location = new Point(259, 9);
+            lblTitulo_cad.Name = "lblTitulo_cad";
+            lblTitulo_cad.Size = new Size(363, 37);
+            lblTitulo_cad.TabIndex = 5;
+            lblTitulo_cad.Text = "FORMULÁRIO DE CADASTRO";
             // 
             // frmLogin
             // 
@@ -100,8 +100,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaption;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(839, 503);
-            Controls.Add(lblcadvacina);
+            ClientSize = new Size(824, 512);
+            Controls.Add(lblTitulo_cad);
             Controls.Add(lblIdade);
             Controls.Add(txtIdade);
             Controls.Add(txtNome);
@@ -121,6 +121,6 @@
         private TextBox txtNome;
         private TextBox txtIdade;
         private Label lblIdade;
-        private Label lblcadvacina;
+        private Label lblTitulo_cad;
     }
 }

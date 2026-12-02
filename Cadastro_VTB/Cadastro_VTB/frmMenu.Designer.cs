@@ -52,7 +52,7 @@
             lblPainel.AutoSize = true;
             lblPainel.BackColor = Color.Transparent;
             lblPainel.Font = new Font("Segoe UI", 18F);
-            lblPainel.ForeColor = Color.White;
+            lblPainel.ForeColor = Color.Black;
             lblPainel.Location = new Point(304, 51);
             lblPainel.Name = "lblPainel";
             lblPainel.Size = new Size(248, 32);
@@ -62,9 +62,9 @@
             // btnClientes
             // 
             btnClientes.Font = new Font("Segoe UI", 15F);
-            btnClientes.Location = new Point(208, 253);
+            btnClientes.Location = new Point(289, 244);
             btnClientes.Name = "btnClientes";
-            btnClientes.Size = new Size(417, 44);
+            btnClientes.Size = new Size(260, 44);
             btnClientes.TabIndex = 1;
             btnClientes.Text = "CLIENTES";
             btnClientes.UseVisualStyleBackColor = true;
@@ -72,9 +72,9 @@
             // btnEstoque
             // 
             btnEstoque.Font = new Font("Segoe UI", 15F);
-            btnEstoque.Location = new Point(208, 303);
+            btnEstoque.Location = new Point(289, 294);
             btnEstoque.Name = "btnEstoque";
-            btnEstoque.Size = new Size(417, 47);
+            btnEstoque.Size = new Size(260, 47);
             btnEstoque.TabIndex = 2;
             btnEstoque.Text = "ESTOQUE";
             btnEstoque.UseVisualStyleBackColor = true;
@@ -82,9 +82,9 @@
             // btnSuporte
             // 
             btnSuporte.Font = new Font("Segoe UI", 15F);
-            btnSuporte.Location = new Point(208, 356);
+            btnSuporte.Location = new Point(289, 347);
             btnSuporte.Name = "btnSuporte";
-            btnSuporte.Size = new Size(417, 40);
+            btnSuporte.Size = new Size(260, 40);
             btnSuporte.TabIndex = 3;
             btnSuporte.Text = "SUPORTE";
             btnSuporte.UseVisualStyleBackColor = true;
@@ -92,9 +92,9 @@
             // btnSair
             // 
             btnSair.Font = new Font("Segoe UI", 15F);
-            btnSair.Location = new Point(208, 402);
+            btnSair.Location = new Point(289, 393);
             btnSair.Name = "btnSair";
-            btnSair.Size = new Size(417, 42);
+            btnSair.Size = new Size(260, 42);
             btnSair.TabIndex = 4;
             btnSair.Text = "SAIR";
             btnSair.UseVisualStyleBackColor = true;
@@ -105,8 +105,8 @@
             lblSubTitulo.AutoSize = true;
             lblSubTitulo.BackColor = Color.Transparent;
             lblSubTitulo.Font = new Font("Segoe UI", 18F);
-            lblSubTitulo.ForeColor = Color.White;
-            lblSubTitulo.Location = new Point(275, 83);
+            lblSubTitulo.ForeColor = Color.Black;
+            lblSubTitulo.Location = new Point(271, 83);
             lblSubTitulo.Name = "lblSubTitulo";
             lblSubTitulo.Size = new Size(300, 32);
             lblSubTitulo.TabIndex = 5;
@@ -117,7 +117,7 @@
             // 
             lblOla.BackColor = Color.Transparent;
             lblOla.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblOla.ForeColor = Color.White;
+            lblOla.ForeColor = Color.Black;
             lblOla.Location = new Point(275, 176);
             lblOla.Name = "lblOla";
             lblOla.Size = new Size(300, 32);
@@ -168,12 +168,14 @@
             equipamentosToolStripMenuItem.Name = "equipamentosToolStripMenuItem";
             equipamentosToolStripMenuItem.Size = new Size(180, 22);
             equipamentosToolStripMenuItem.Text = "Equipamentos";
+            equipamentosToolStripMenuItem.Click += equipamentosToolStripMenuItem_Click;
             // 
             // clientesToolStripMenuItem
             // 
             clientesToolStripMenuItem.Name = "clientesToolStripMenuItem";
             clientesToolStripMenuItem.Size = new Size(180, 22);
             clientesToolStripMenuItem.Text = "Clientes";
+            clientesToolStripMenuItem.Click += clientesToolStripMenuItem_Click;
             // 
             // ajudaToolStripMenuItem
             // 

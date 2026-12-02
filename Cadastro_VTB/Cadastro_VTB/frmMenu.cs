@@ -67,5 +67,17 @@ namespace Cadastro_VTB
             frmSobre sobre = new frmSobre();
             sobre.ShowDialog();
         }
+
+        private void clientesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmCadastro_Cliente sobre = new frmCadastro_Cliente();
+            sobre.ShowDialog();
+        }
+
+        private void equipamentosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmCadastro_Equipamentos sobre = new frmCadastro_Equipamentos();
+            sobre.ShowDialog();
+        }
     }
 }
