@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Cadastro_VTB/1.0.0": {
+        "runtime": {
+          "Cadastro_VTB.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cadastro_VTB/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
